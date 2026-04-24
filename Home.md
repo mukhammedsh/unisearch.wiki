@@ -1,14 +1,13 @@
-# 🎓 UniSearch: Платформа интеллектуального подбора образования
+# 🎓 Welcome to UniSearch Wiki (2026)
 
-**UniSearch** — это экосистема, которая делает процесс поступления прозрачным и персонализированным. Мы объединяем глубокую аналитику данных (Big Data) и передовые алгоритмы ранжирования (ML).
+**UniSearch** is an intelligent ecosystem designed to simplify the university admissions process. We replace the chaos of manual searching with precision AI ranking and a clean, "Calm Academic" user experience.
 
-### 🚀 Почему мы?
-- **AI-Driven**: Наш движок **UniFit** анализирует не только баллы, но и "культурный код" студента.
-- **Official Only**: Мы работаем только с официальными данными, исключая фейки и устаревшую информацию.
-- **Cross-Platform**: Единый опыт на Desktop, Web-mobile и в будущем — нативном Android приложении.
+## 🚀 Vision
+Our mission is to become the primary global entry point for students. By combining official data with advanced Machine Learning, we help students find not just any university, but the *right* one.
 
-### 📚 Для разработчиков и партнеров
-- [Инженерная культура и Тек-стек](Development-Guide)
-- [Логика алгоритмов UniFit](UniFit-Logic)
-- [Дизайн-код системы](Design-Language)
-- [Стратегия развития (Roadmap)](Roadmap)
+## 📌 Key Documentation
+*   **[Roadmap 2026](Roadmap)** — Our strategic goals, from mobile apps to global expansion.
+*   **[UniFit Engine](UniFit-Logic)** — Deep dive into our proprietary matching and ranking algorithms.
+*   **[Design Language](Design-System)** — The philosophy behind our "Calm Academic Workspace" and UI tokens.
+*   **[Developer Guide](Development-Guide)** — Tech stack details, setup instructions, and engineering standards.
+*   **[Data & Privacy Policy](Data-Policy)** — How we handle official information and media assets.
