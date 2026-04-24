@@ -1,21 +1,17 @@
-# 🚀 Руководство разработчика
+# 🚀 Developer Guide
 
-## 🛠️ Быстрый старт
-1. **Установка**: `npm install` в корне проекта.
-2. **Запуск**: `npm run dev` (запускает и бэкенд, и фронтенд).
-3. **Локальный API**: По умолчанию доступен на `localhost:8000`.
+## 🛠️ Current Technology Stack
+- **Backend**: FastAPI (Python 3.12+), Pydantic v2.
+- **Frontend**: Vanilla JS (ES6+ Modules), CSS Variables.
+- **Cache & AI**: Redis for ranking acceleration and session state.
+- **Testing**: Playwright (E2E), Pytest (Unit/Integration).
 
-## 🧪 Тестирование
-Перед каждым пушем необходимо проверять работоспособность:
-- `npm run check:i18n` — проверка полноты переводов.
-- `npm run test:backend` — запуск Pytest.
-- `npm run test:e2e` — запуск браузерных тестов Playwright.
+## 💻 Essential Commands
+- `npm run dev`: Launch the full stack (Backend + Frontend).
+- `npm run sync:heroicons`: Update Heroicons across the project.
+- `npm run test:e2e`: Run all Playwright browser tests.
+- `npm run bump:version`: Increment project version according to SemVer.
 
-## 📦 Процесс релиза (Workflow)
-1. Проверить `git diff` на отсутствие лишних файлов.
-2. Поднять версию: `npm run bump:version -- [patch|minor|major]`.
-3. Описать изменения в `CHANGELOG.md`.
-4. Создать git tag и запушить.
-
----
-*Полный протокол работы: `AGENTS.md`*
+## 🔐 Authentication & State
+- **Current**: Local profile state management in the browser.
+- **Planned**: Transition to Google OAuth 2.0 (see `docs/google_auth_user_state_migration.md`).
