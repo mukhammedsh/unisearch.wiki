@@ -1,16 +1,18 @@
-# 🎓 Welcome to UniSearch Wiki
+# 🎓 UniSearch: The Intelligent Education Ecosystem
 
-**UniSearch** is an intelligent ecosystem designed to simplify the university admissions process. We replace the chaos of manual searching with precision AI ranking and a clean, "Calm Academic" user experience.
+**UniSearch** is more than a search engine; it's a "Calm Academic Workspace" that guides students through the complex journey of global admissions. By leveraging Big Data and Machine Learning, we turn thousands of official university documents into personalized, actionable insights.
 
-## 🚀 Vision
-Our mission is to become the primary global entry point for students. By combining official data with advanced Machine Learning, we help students find not just any university, but the *right* one.
+## 🌟 Our Philosophy
+- **Precision Over Noise**: We only use official sources. No fake reviews, no outdated data.
+- **AI-Human Synergy**: Our UniFit engine understands the "vibe" and "match" where traditional filters fail.
+- **Academic Serenity**: A UI designed for focus, productivity, and long-term planning.
 
-## 📌 Key Documentation
-*   **[Roadmap 2026](Roadmap)** — Our strategic goals, from mobile apps to global expansion.
-*   **[UniFit Engine](UniFit-Logic)** — Deep dive into our proprietary matching and ranking algorithms.
-*   **[Design Language](Design-System)** — The philosophy behind our "Calm Academic Workspace" and UI tokens.
-*   **[Developer Guide](Development-Guide)** — Tech stack details, setup instructions, and engineering standards.
-*   **[Data & Privacy Policy](Data-Policy)** — How we handle official information and media assets.
+## 📌 Strategic Sections
+*   **[Roadmap 2026](Roadmap)** — From web tool to global mobile ecosystem.
+*   **[UniFit Engine](UniFit-Logic)** — Technical breakdown of our matching algorithms.
+*   **[Design Language](Design-System)** — Our "Notion-like" UI/UX principles.
+*   **[Development Guide](Development-Guide)** — Tech stack and AI-Agent protocols for contributors.
+*   **[Data Policy](Data-Policy)** — Standards for truth, media, and JSON storage.
 
 ---
-> *This knowledge base is maintained by the UniSearch Core Team and AI Agents.*
+> *Empowering the next generation of global scholars.*
