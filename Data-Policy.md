@@ -1,19 +1,16 @@
-# 📊 Политика данных и медиа-контент
+# 📊 Data Integrity & Media Standards
 
-Достоверность — наш главный приоритет. Мы не используем агрегаторы, только официальные источники.
+We are the "Source of Truth" for university information.
 
-## 🛠️ Источники данных
-1. Официальные сайты университетов.
-2. Приемные кампании (Admission PDF).
-3. Государственные реестры вузов.
+## 🛠️ Data Sourcing
+1. Official University Admission Portals.
+2. Verified Admission PDFs.
+3. Government Education Databases.
 
-## 🖼️ Медиа-стандарты
-- **Логотипы**: Формат 1:1 (PNG), прозрачный фон.
-- **Обложки**: Формат 16:9 (JPG), высокое разрешение.
-- **Пути**: Все файлы хранятся в `university_assets/`.
+## 🖼️ Media Assets
+- **University Covers**: 16:9 Aspect Ratio (JPG).
+- **Logos**: 1:1 Aspect Ratio (PNG, transparent).
+- **Storage**: All assets must be in `university_assets/` and referenced in JSON.
 
-## 🗄️ Хранение
-Данные хранятся в формате JSON в папке `backend/data/`. Это позволяет быстро обновлять информацию без сложных миграций базы данных.
-
----
-*Инструкции по обновлению: `docs/data_research/`*
+## 🗄️ Database
+We use a lightweight JSON-based storage in `backend/data/` for rapid updates and high performance without the overhead of traditional DB migrations.
