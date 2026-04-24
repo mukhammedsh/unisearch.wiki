@@ -1,4 +1,4 @@
-# 🎓 Welcome to UniSearch Wiki (2026)
+# 🎓 Welcome to UniSearch Wiki
 
 **UniSearch** is an intelligent ecosystem designed to simplify the university admissions process. We replace the chaos of manual searching with precision AI ranking and a clean, "Calm Academic" user experience.
 
@@ -11,3 +11,6 @@ Our mission is to become the primary global entry point for students. By combini
 *   **[Design Language](Design-System)** — The philosophy behind our "Calm Academic Workspace" and UI tokens.
 *   **[Developer Guide](Development-Guide)** — Tech stack details, setup instructions, and engineering standards.
 *   **[Data & Privacy Policy](Data-Policy)** — How we handle official information and media assets.
+
+---
+> *This knowledge base is maintained by the UniSearch Core Team and AI Agents.*
