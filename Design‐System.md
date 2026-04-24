@@ -1,23 +1,16 @@
 # 🎨 Design System: Calm Academic Workspace
 
-Мы придерживаемся стиля **Native-like Productivity Tool** (как Notion или Linear). Наша цель — создать рабочий инструмент, а не рекламный лендинг.
+We build a **Native-like Productivity Tool**. Our UI feels like a professional instrument (Notion/Linear), not a generic SaaS landing page.
 
-## 💎 Основные принципы
-- **Плоская структура**: Минимум теней, максимум четких разделительных линий (`var(--line)`).
-- **Скругления**: Унифицированы (10-16px). Никаких «овальных» кнопок.
-- **Типография**: Используем современные шрифты (Inter, Outfit).
-- **Интерактивность**: Плавные переходы через `opacity` и `transform` (spring-style).
+## 💎 Design Tokens (CSS Variables)
+- **Primary**: `--accent: #5715db` (Deep Indigo).
+- **Surfaces**: `--bg` (#ffffff / #0f0f0f) and `--surface` (#ffffff / #1a1a1a).
+- **Separators**: `--line: rgba(0, 0, 0, 0.08)` (Key for our flat structure).
 
-## 🎨 Цветовая палитра
-Мы используем строго CSS-переменные из `frontend/css/style.css`:
-- `var(--surface)` — основной фон.
-- `var(--accent)` — акцентный цвет (для Primary кнопок).
-- `var(--text-main)` — основной текст.
+## 📏 Geometry & Typography
+- **Radii**: 10px for UI elements, 18px for major containers (modals/cards).
+- **Typography**: "Noto Sans" and "Outfit" for a modern, legible feel.
+- **Elevation**: Zero `box-shadow` on cards; we use borders to define space.
 
-## 📦 Компоненты
-- **Карточки**: Белый/темный фон, рамка 1px, без тени.
-- **Иконки**: Строго Heroicons (синхронизация через `npm run sync:heroicons`).
-- **Табы**: Только Underline-tabs (никаких Pill Tabs).
-
----
-*Спецификации: `docs/design-system.md`*
+## 🌓 Dark Mode
+Full support via `data-theme="dark"`. All components must be tested for contrast and readability in both themes.
