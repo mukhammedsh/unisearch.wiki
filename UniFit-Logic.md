@@ -1,5 +1,3 @@
-# UniFit Logic
-
 UniFit is the recommendation layer of UniSearch. Its job is to rank universities by how well they match a student's profile, preferences, academic background, interests, and financial context.
 
 UniChance is the admission estimate layer. Its job is to estimate how realistic admission is for a selected university or track.
