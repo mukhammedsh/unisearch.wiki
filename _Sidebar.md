@@ -1,12 +1,15 @@
-### 🎓 General
-* [🏠 Home](Home)
-* [🗺️ Roadmap 2026](Roadmap)
+### General
 
-### 🧠 Technology
-* [🤖 UniFit Logic](UniFit-Logic)
-* [🎨 Design System](Design-System)
-* [🚀 Dev & AI Guide](Development-Guide)
+* [Home](Home)
+* [Roadmap 2026](Roadmap)
 
-### 📂 Resources
-* [📊 Data Policy](Data-Policy)
-* [🛡️ Security](Security)
+### Technology
+
+* [UniFit Logic](UniFit-Logic)
+* [Design System](Design-System)
+* [Development Guide](Development-Guide)
+
+### Resources
+
+* [Data Policy](Data-Policy)
+* [Security](Security)
