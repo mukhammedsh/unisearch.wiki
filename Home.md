@@ -1,5 +1,3 @@
-# UniSearch
-
 UniSearch is a full-stack web app for university discovery and decision support.
 It helps students explore universities, compare options, estimate fit, and make a more informed admission plan.
 
